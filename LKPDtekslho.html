@@ -23,9 +23,8 @@
       padding: 2rem 1rem;
     }
 
-    /* Container utama yang akan dicetak ke PDF */
     .lkpd-container {
-      max-width: 1000px;
+      max-width: 1100px;
       width: 100%;
       background: white;
       border-radius: 24px;
@@ -35,7 +34,6 @@
       transition: all 0.2s;
     }
 
-    /* Header LKPD */
     .header {
       text-align: center;
       margin-bottom: 2rem;
@@ -55,7 +53,6 @@
       padding-bottom: 4px;
     }
 
-    /* Tabel info */
     .info-table {
       width: 100%;
       border-collapse: collapse;
@@ -90,7 +87,6 @@
       border-bottom: 2px solid #1e6f5c;
     }
 
-    /* Teks bacaan */
     .reading-text {
       background: #f5f9fe;
       padding: 1.4rem 1.6rem;
@@ -110,7 +106,6 @@
       margin-right: 4px;
     }
 
-    /* section kegiatan */
     .kegiatan-section {
       margin-top: 2.3rem;
     }
@@ -129,7 +124,6 @@
       font-size: 0.92rem;
     }
 
-    /* Tabel interaktif */
     .responsive-table {
       overflow-x: auto;
       margin-bottom: 1.8rem;
@@ -175,14 +169,18 @@
     textarea {
       min-height: 45px;
     }
-    .small-col {
-      width: 65px;
+
+    /* Lebar kolom disesuaikan */
+    .col-no {
+      width: 60px;
     }
-    .medium-col {
+    .col-jenis {
       width: 130px;
     }
+    .col-kutipan {
+      width: auto;
+    }
 
-    /* Simpulan */
     .simpulan-box {
       background: #edf4f0;
       border-radius: 16px;
@@ -204,7 +202,6 @@
       font-size: 0.95rem;
     }
 
-    /* Tombol download */
     .btn-download {
       background: #0f3b4c;
       border: none;
@@ -244,13 +241,11 @@
 </head>
 <body>
   <div class="lkpd-container" id="lkpdContainer">
-    <!-- Header dan identitas -->
     <div class="header">
       <h1>LEMBAR KERJA PESERTA DIDIK</h1>
       <div class="sub">Ciri Kebahasaan Teks Laporan Hasil Observasi (LHO)</div>
     </div>
 
-    <!-- Tabel informasi -->
     <table class="info-table">
       <tr>
         <td>Mata Pelajaran</td>
@@ -272,7 +267,6 @@
       </tr>
     </table>
 
-    <!-- Teks bacaan LHO -->
     <div class="reading-text">
       <p><span class="sentence-num">(1)</span> Terumbu karang adalah ekosistem laut yang terbentuk dari kumpulan hewan karang beserta kerangka kapur yang dihasilkannya. <span class="sentence-num">(2)</span> Ekosistem ini merupakan salah satu ekosistem paling produktif di bumi karena mampu menopang kehidupan ribuan jenis biota laut. <span class="sentence-num">(3)</span> Terumbu karang umumnya tumbuh di perairan dangkal, jernih, dan hangat dengan suhu antara 23–29 derajat Celsius.</p>
       <p><span class="sentence-num">(4)</span> Secara struktur, terumbu karang terdiri atas tiga bagian utama, yaitu karang tepi, karang penghalang, dan atol. <span class="sentence-num">(5)</span> Karang tepi tumbuh menempel langsung pada garis pantai, sedangkan karang penghalang tumbuh agak jauh dari pantai dan dipisahkan oleh laguna. <span class="sentence-num">(6)</span> Adapun atol berbentuk cincin dan biasanya mengelilingi laguna di tengah laut. <span class="sentence-num">(7)</span> Setiap polip karang memiliki tubuh lunak berbentuk tabung kecil dan tentakel penyengat yang digunakan untuk menangkap plankton.</p>
@@ -280,18 +274,22 @@
       <p><span class="sentence-num">(11)</span> Sayangnya, kelestarian terumbu karang kini semakin terancam akibat pemanasan global, pencemaran laut, dan penangkapan ikan menggunakan bahan peledak. <span class="sentence-num">(12)</span> Apabila suhu air laut meningkat drastis, karang akan mengalami pemutihan atau coral bleaching sehingga lambat laun dapat mati. <span class="sentence-num">(13)</span> Oleh karena itu, upaya pelestarian terumbu karang perlu terus digalakkan agar ekosistem laut tetap terjaga.</p>
     </div>
 
-    <!-- KEGIATAN 1 -->
+    <!-- KEGIATAN 1 : ditambah baris menjadi masing-masing 4 baris -->
     <div class="kegiatan-section">
       <div class="kegiatan-title">Kegiatan 1 — Kalimat Definisi & Deskripsi</div>
-      <div class="sub-instruction">Tentukan nomor kalimat dan kutipan yang termasuk kalimat definisi dan deskripsi.</div>
+      <div class="sub-instruction">Tentukan nomor kalimat dan kutipan yang termasuk kalimat definisi dan deskripsi. (Masing-masing minimal 2, bisa lebih)</div>
       <div class="responsive-table">
         <table id="tabelKeg1">
-          <thead> <tr><th>Jenis Kalimat</th><th>No.</th><th>Kutipan Kalimat</th></tr> </thead>
+          <thead> <tr><th>Jenis Kalimat</th><th class="col-no">No.</th><th class="col-kutipan">Kutipan Kalimat</th></tr> </thead>
           <tbody>
-            <tr><td rowspan="3"><strong>Kalimat definisi</strong></td><td><input type="text" class="no-def" placeholder="No"></td><td><input type="text" class="kutipan-def" placeholder="Tulis kutipan"></td></tr>
+            <!-- Definisi: 4 baris -->
+            <tr><td rowspan="4"><strong>Kalimat definisi</strong></td><td><input type="text" class="no-def" placeholder="No"></td><td><input type="text" class="kutipan-def" placeholder="Tulis kutipan"></td></tr>
             <tr><td><input type="text" class="no-def" placeholder="No"></td><td><input type="text" class="kutipan-def" placeholder="Kutipan"></td></tr>
             <tr><td><input type="text" class="no-def" placeholder="No"></td><td><input type="text" class="kutipan-def" placeholder="Kutipan"></td></tr>
-            <tr><td rowspan="3"><strong>Kalimat deskripsi</strong></td><td><input type="text" class="no-desk" placeholder="No"></td><td><input type="text" class="kutipan-desk" placeholder="Kutipan"></td></tr>
+            <tr><td><input type="text" class="no-def" placeholder="No"></td><td><input type="text" class="kutipan-def" placeholder="Kutipan"></td></tr>
+            <!-- Deskripsi: 4 baris -->
+            <tr><td rowspan="4"><strong>Kalimat deskripsi</strong></td><td><input type="text" class="no-desk" placeholder="No"></td><td><input type="text" class="kutipan-desk" placeholder="Kutipan"></td></tr>
+            <tr><td><input type="text" class="no-desk" placeholder="No"></td><td><input type="text" class="kutipan-desk" placeholder="Kutipan"></td></tr>
             <tr><td><input type="text" class="no-desk" placeholder="No"></td><td><input type="text" class="kutipan-desk" placeholder="Kutipan"></td></tr>
             <tr><td><input type="text" class="no-desk" placeholder="No"></td><td><input type="text" class="kutipan-desk" placeholder="Kutipan"></td></tr>
           </tbody>
@@ -305,10 +303,8 @@
       <div class="sub-instruction">Temukan lima konjungsi, nomor kalimat, kutipan, dan jenis hubungan makna.</div>
       <div class="responsive-table">
         <table id="tabelKeg2">
-          <thead> <tr><th>Konjungsi</th><th>No. Kalimat</th><th>Kutipan Kalimat</th><th>Jenis Hubungan Makna</th></tr> </thead>
-          <tbody id="konjungsiBody">
-            <!-- akan diisi 5 baris otomatis via JS agar rapi, tapi kita sediakan langsung 5 baris -->
-          </tbody>
+          <thead> <tr><th>Konjungsi</th><th class="col-no">No. Kalimat</th><th>Kutipan Kalimat</th><th class="col-jenis">Jenis Hubungan Makna</th></tr> </thead>
+          <tbody id="konjungsiBody"></tbody>
         </table>
       </div>
     </div>
@@ -319,7 +315,7 @@
       <div class="sub-instruction">Pilih tiga kalimat, tentukan jenisnya dan beri alasan singkat.</div>
       <div class="responsive-table">
         <table id="tabelKeg3">
-          <thead> <tr><th>No.</th><th>Kutipan Kalimat</th><th>Simpleks / Kompleks</th><th>Alasan</th></tr> </thead>
+          <thead> <tr><th class="col-no">No.</th><th>Kutipan Kalimat</th><th class="col-jenis">Simpleks / Kompleks</th><th>Alasan</th></tr> </thead>
           <tbody id="simpleksBody"></tbody>
         </table>
       </div>
@@ -337,12 +333,11 @@
       </div>
     </div>
 
-    <!-- SIMPULAN -->
     <div class="simpulan-box">
       <h3>F. Simpulan</h3>
       <textarea id="simpulanText" placeholder="Tuliskan simpulan tentang fungsi ciri kebahasaan dalam membangun teks LHO..."></textarea>
     </div>
-  </div><!-- end lkpd-container -->
+  </div>
 
   <button class="btn-download" id="downloadPDF">
     <span>📄</span> Unduh LKPD (PDF)
@@ -351,9 +346,8 @@
 
   <script>
     (function() {
-      // Inisialisasi baris kosong untuk tabel kegiatan 2,3,4
       function generateRows() {
-        // Kegiatan 2 : 5 baris konjungsi
+        // Kegiatan 2 : 5 baris
         const tbodyKonj = document.getElementById('konjungsiBody');
         tbodyKonj.innerHTML = '';
         for (let i = 0; i < 5; i++) {
@@ -367,7 +361,7 @@
           tbodyKonj.appendChild(row);
         }
 
-        // Kegiatan 3 : 3 baris simpleks/kompleks
+        // Kegiatan 3 : 3 baris
         const tbodySim = document.getElementById('simpleksBody');
         tbodySim.innerHTML = '';
         for (let i = 0; i < 3; i++) {
@@ -381,7 +375,7 @@
           tbodySim.appendChild(row);
         }
 
-        // Kegiatan 4 : 5 istilah teknis
+        // Kegiatan 4 : 5 baris
         const tbodyTek = document.getElementById('teknisBody');
         tbodyTek.innerHTML = '';
         for (let i = 0; i < 5; i++) {
@@ -396,11 +390,8 @@
 
       generateRows();
 
-      // Fungsi untuk mengambil semua data dan menyusun PDF
       window.downloadPDF = function() {
         const container = document.getElementById('lkpdContainer');
-        
-        // Opsi html2canvas
         html2canvas(container, {
           scale: 2,
           backgroundColor: '#ffffff',
@@ -411,40 +402,29 @@
           const imgData = canvas.toDataURL('image/png');
           const { jsPDF } = window.jspdf;
           const pdf = new jsPDF('p', 'mm', 'a4');
-          
-          const imgWidth = 210; // A4 width in mm
+          const imgWidth = 210;
           const pageHeight = 297;
           const imgHeight = (canvas.height * imgWidth) / canvas.width;
-          
           let heightLeft = imgHeight;
           let position = 0;
-          
-          // Tambahkan gambar, jika lebih dari satu halaman
           pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);
           heightLeft -= pageHeight;
-          
           while (heightLeft > 0) {
             position = heightLeft - imgHeight;
             pdf.addPage();
             pdf.addImage(imgData, 'PNG', 0, position, imgWidth, imgHeight);
             heightLeft -= pageHeight;
           }
-          
-          // Nama file berdasarkan kelompok
           const kelompok = document.getElementById('namaKelompok')?.value || 'LKPD';
           const sanitized = kelompok.replace(/[^a-z0-9]/gi, '_').substring(0, 20);
           pdf.save(`LKPD_LHO_${sanitized}.pdf`);
         }).catch(error => {
           console.error('Gagal membuat PDF:', error);
-          alert('Terjadi kesalahan saat membuat PDF. Pastikan semua konten termuat.');
+          alert('Terjadi kesalahan saat membuat PDF.');
         });
       };
 
-      // Event listener tombol download
       document.getElementById('downloadPDF').addEventListener('click', downloadPDF);
-
-      // Optional: pastikan input tidak kosong terlalu banyak (hanya peringatan ramah)
-      // Tidak memblokir, hanya membantu
     })();
   </script>
 </body>
